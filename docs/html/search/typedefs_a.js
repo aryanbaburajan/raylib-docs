@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['raudiobuffer_0',['rAudioBuffer',['../raudio_8h.html#a53ee67bfd6936f88ce7aeea66281cad8',1,'rAudioBuffer():&#160;raudio.h'],['../raylib_8h.html#a53ee67bfd6936f88ce7aeea66281cad8',1,'rAudioBuffer():&#160;raylib.h']]],
+  ['raudiobuffer_0',['rAudioBuffer',['../raylib_8h.html#a53ee67bfd6936f88ce7aeea66281cad8',1,'raylib.h']]],
   ['raudioprocessor_1',['rAudioProcessor',['../raylib_8h.html#abe3657d24125a36b84be673fd4bb2234',1,'raylib.h']]],
   ['ray_2',['Ray',['../raylib_8h.html#a5cef0f6804e38173c4d08f02223c4d97',1,'raylib.h']]],
   ['raycollision_3',['RayCollision',['../raylib_8h.html#aa4c8f0c7fd27524ad27d0c640f6ae290',1,'raylib.h']]],
