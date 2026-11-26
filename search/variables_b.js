@@ -24,8 +24,8 @@ var searchData=
   ['meshes_21',['meshes',['../struct_model.html#a7f93cb54ea24bf7924d4f80108a08830',1,'Model']]],
   ['meshmaterial_22',['meshMaterial',['../struct_model.html#a6b087059b8483abc9ab890b75318ffef',1,'Model']]],
   ['min_23',['min',['../struct_bounding_box.html#ac7b45b824a363742b6daaff2d84d174d',1,'BoundingBox']]],
-  ['mipmaps_24',['mipmaps',['../struct_image.html#ac71c68ce8d15282e01cd9010d4064328',1,'Image::mipmaps()'],['../struct_texture.html#a3800e193e0433142dd3f1a52f4c2b92d',1,'Texture::mipmaps()']]],
-  ['mode_25',['mode',['../structrl_draw_call.html#a9875d60878d97afd05ad7b50c257164d',1,'rlDrawCall']]],
-  ['mouse_26',['Mouse',['../struct_core_data.html#a596038715d3b7f1adb31e3cc2dfac8fb',1,'CoreData']]],
-  ['multichannel_27',['MultiChannel',['../struct_audio_data.html#a9da2d4fffd78e38513e2edc0fcb72857',1,'AudioData']]]
+  ['mipmaps_24',['mipmaps',['../struct_image.html#ac71c68ce8d15282e01cd9010d4064328',1,'Image::mipmaps'],['../struct_texture.html#a3800e193e0433142dd3f1a52f4c2b92d',1,'Texture::mipmaps']]],
+  ['mixedprocessor_25',['mixedProcessor',['../struct_audio_data.html#ad762c9a6b68f1adde806c847d7e0540f',1,'AudioData']]],
+  ['mode_26',['mode',['../structrl_draw_call.html#a9875d60878d97afd05ad7b50c257164d',1,'rlDrawCall']]],
+  ['mouse_27',['Mouse',['../struct_core_data.html#a27ed15a288a55db09a0c0340ed555af2',1,'CoreData']]]
 ];

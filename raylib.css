@@ -1,0 +1,91 @@
+/* Match the typography and neutral palette of https://www.raylib.com/. */
+@font-face {
+  font-family: Raylib Pixel;
+  src: url('https://www.raylib.com/common/font/acme_7_wide_xtnd.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, html:not(.dark-mode) {
+  color-scheme: light;
+  --font-family-normal: 'Courier New', Courier, monospace;
+  --font-family-monospace: 'Courier New', Courier, monospace;
+  --font-family-nav: 'Raylib Pixel', 'Courier New', monospace;
+  --font-family-title: 'Courier New', Courier, monospace;
+  --font-family-toc: 'Courier New', Courier, monospace;
+  --font-family-search: 'Courier New', Courier, monospace;
+  --font-family-tooltip: 'Courier New', Courier, monospace;
+  --page-background-color: #f5f5f5;
+  --page-foreground-color: #111;
+  --page-link-color: #333;
+  --page-visited-link-color: #333;
+  --header-background-color: #f5f5f5;
+  --header-separator-color: #c8c8c8;
+  --header-gradient-image: none;
+  --title-background-color: #fff;
+  --title-separator-color: #8c8c8c;
+  --separator-color: #c8c8c8;
+  --group-header-color: #111;
+  --group-header-separator-color: #c8c8c8;
+  --index-odd-item-bg-color: #eee;
+  --index-even-item-bg-color: #f5f5f5;
+  --memdecl-background-color: #eee;
+  --memdecl-separator-color: #d0d0d0;
+  --memdef-border-color: #c8c8c8;
+  --memdef-title-background-color: #e4e4e4;
+  --memdef-title-gradient-image: none;
+  --memdef-proto-background-color: #e4e4e4;
+  --memdef-proto-text-color: #111;
+  --memdef-doc-background-color: #fff;
+  --table-cell-border-color: #c8c8c8;
+  --table-header-background-color: #505050;
+  --nav-background-color: #fff;
+  --nav-gradient-image: none;
+  --nav-gradient-hover-image: none;
+  --nav-gradient-active-image: none;
+  --nav-separator-image: none;
+  --nav-text-normal-color: #505050;
+  --nav-text-hover-color: #000;
+  --nav-text-active-color: #000;
+  --nav-text-normal-shadow: none;
+  --nav-text-hover-shadow: none;
+  --nav-text-active-shadow: none;
+  --nav-menu-button-color: #505050;
+  --nav-menu-background-color: #fff;
+  --nav-menu-foreground-color: #505050;
+  --nav-arrow-color: #8c8c8c;
+  --search-filter-background-color: #f5f5f5;
+  --search-filter-border-color: #c8c8c8;
+  --search-filter-highlight-bg-color: #505050;
+  --search-results-foreground-color: #333;
+  --search-results-background-color: #f5f5f5;
+  --fragment-background-color: #fff;
+  --fragment-border-color: #c8c8c8;
+  --code-link-color: #333;
+  --footer-foreground-color: #828282;
+}
+
+body { font-size: 15px; line-height: 1.6; }
+#titlearea { background: #fff; border-bottom: 2px solid #8c8c8c; }
+#projectrow { max-width: 1100px; margin: auto; }
+#projectlogo { padding: 18px 20px; }
+#projectlogo img { width: 64px; height: 64px; }
+#projectname { font-family: 'Raylib Pixel', 'Courier New', monospace; font-size: 24px; }
+#projectnumber { font-family: 'Courier New', Courier, monospace; font-size: 14px; }
+#projectbrief { font-family: 'Courier New', Courier, monospace; font-size: 14px; }
+#main-nav { background: #fff; border-bottom: 1px solid #c8c8c8; }
+.sm-dox { max-width: 1100px; margin: auto; }
+.sm-dox a, .sm-dox a:focus, .sm-dox a:hover, .sm-dox a:active { font-weight: normal; font-size: 12px; }
+.sm-dox a:hover, .sm-dox a.highlighted, .sm-dox a.current { background: #e4e4e4; color: #000; text-shadow: none; }
+div.header { border-bottom: 1px solid #c8c8c8; }
+div.headertitle, div.contents { max-width: 1100px; margin-left: auto; margin-right: auto; padding-left: 20px; padding-right: 20px; }
+div.title, h1, h2, h3 { font-family: 'Courier New', Courier, monospace; }
+a:hover { color: #777; }
+div.fragment, .memproto, .memdoc { border-radius: 0; box-shadow: none; }
+hr.footer { border-color: #c8c8c8; }
+@media (max-width: 767px) {
+  #projectlogo { padding: 12px; }
+  #projectbrief { font-size: 12px; }
+  div.headertitle, div.contents { padding-left: 12px; padding-right: 12px; }
+}

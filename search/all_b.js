@@ -110,8 +110,11 @@ var searchData=
   ['key_5fy_107',['KEY_Y',['../raylib_8h.html#a94b4a5e76ed30c0af90a1bbbdc214b2ba5d44524b2a6090fa97aa9353d69f67a3',1,'raylib.h']]],
   ['key_5fz_108',['KEY_Z',['../raylib_8h.html#a94b4a5e76ed30c0af90a1bbbdc214b2baadc60d2de1d019604547c0df88f84cda',1,'raylib.h']]],
   ['key_5fzero_109',['KEY_ZERO',['../raylib_8h.html#a94b4a5e76ed30c0af90a1bbbdc214b2bac8776f054257b7478532d545ea30d67f',1,'raylib.h']]],
-  ['keyboard_110',['Keyboard',['../struct_core_data.html#a2c61a85fc91799bbba219c6f4dc0142e',1,'CoreData']]],
+  ['keyboard_110',['Keyboard',['../struct_core_data.html#acdfeddf49ce1bd11ca01aafcd7aac40f',1,'CoreData']]],
   ['keyboardkey_111',['KeyboardKey',['../raylib_8h.html#a94b4a5e76ed30c0af90a1bbbdc214b2b',1,'raylib.h']]],
-  ['keypressedqueue_112',['keyPressedQueue',['../struct_core_data.html#a9f0aabc06f73bed58fbe2c9dea87d340',1,'CoreData']]],
-  ['keypressedqueuecount_113',['keyPressedQueueCount',['../struct_core_data.html#a7fe233b6db17f8ca523fc528db59edbb',1,'CoreData']]]
+  ['keyframecount_112',['keyframeCount',['../struct_model_animation.html#a510015a7b36dd5f54b7762c4de7d4625',1,'ModelAnimation']]],
+  ['keyframeposes_113',['keyframePoses',['../struct_model_animation.html#a143c44d65a11de7b33ae1c4e669bc35b',1,'ModelAnimation']]],
+  ['keypressedqueue_114',['keyPressedQueue',['../struct_core_data.html#a9f0aabc06f73bed58fbe2c9dea87d340',1,'CoreData']]],
+  ['keypressedqueuecount_115',['keyPressedQueueCount',['../struct_core_data.html#a7fe233b6db17f8ca523fc528db59edbb',1,'CoreData']]],
+  ['keyrepeatinframe_116',['keyRepeatInFrame',['../struct_core_data.html#ae862f78a0afd1089769819527602b8e1',1,'CoreData']]]
 ];

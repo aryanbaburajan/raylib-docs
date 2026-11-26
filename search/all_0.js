@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['_5fstdbool_5fh_0',['_STDBOOL_H',['../raudio_8h.html#acf321a232134025756777f61825c714b',1,'raudio.h']]]
+  ['_5fcrt_5finternal_5fnonstdc_5fnames_0',['_CRT_INTERNAL_NONSTDC_NAMES',['../rcore_8c.html#ace66dc8de231f94faa9bfc31f7f00154',1,'rcore.c']]],
+  ['_5fglfwconnectnull_1',['_glfwConnectNull',['../rglfw_8c.html#ab1d5e6831b39be2c5c38a03e6c2d0b86',1,'rglfw.c']]]
 ];

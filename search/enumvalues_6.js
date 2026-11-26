@@ -1,11 +1,20 @@
 var searchData=
 [
-  ['log_5fall_0',['LOG_ALL',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a87cff070224b283d7aace436723245fc',1,'raylib.h']]],
-  ['log_5fdebug_1',['LOG_DEBUG',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285ab9f002c6ffbfd511da8090213227454e',1,'raylib.h']]],
-  ['log_5ferror_2',['LOG_ERROR',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a230506cce5c68c3bac5a821c42ed3473',1,'raylib.h']]],
-  ['log_5ffatal_3',['LOG_FATAL',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285ac630750884d91cb9767ef2200bbb048b',1,'raylib.h']]],
-  ['log_5finfo_4',['LOG_INFO',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a6e98ff471e3ce6c4ef2d75c37ee51837',1,'raylib.h']]],
-  ['log_5fnone_5',['LOG_NONE',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a85639df34979de4e5ff6f7b05e4de8f1',1,'raylib.h']]],
-  ['log_5ftrace_6',['LOG_TRACE',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a5b76dd51db62558b1952158ba38b723f',1,'raylib.h']]],
-  ['log_5fwarning_7',['LOG_WARNING',['../raylib_8h.html#a53d4e0542e6c07e7792510e986785285a8f6fe15bfe15104da6d1b360194a5400',1,'raylib.h']]]
+  ['input_5fgamepad_5faxis_5fmotion_0',['INPUT_GAMEPAD_AXIS_MOTION',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca8968b4a285944f8a11278dd5cbf1f25e',1,'rcore.c']]],
+  ['input_5fgamepad_5fbutton_5fdown_1',['INPUT_GAMEPAD_BUTTON_DOWN',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12caa114d14517cd36295c41aa0750b93675',1,'rcore.c']]],
+  ['input_5fgamepad_5fbutton_5fup_2',['INPUT_GAMEPAD_BUTTON_UP',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca63017f7a40ea840e1b890de4e4489193',1,'rcore.c']]],
+  ['input_5fgamepad_5fconnect_3',['INPUT_GAMEPAD_CONNECT',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cafe030ff5be5ec2315569670ca3f5bcf5',1,'rcore.c']]],
+  ['input_5fgamepad_5fdisconnect_4',['INPUT_GAMEPAD_DISCONNECT',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cabfafff1b04024cbc6ea1f4ca6e1b87e4',1,'rcore.c']]],
+  ['input_5fgesture_5',['INPUT_GESTURE',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12caf5213e018a099537d9997af185165366',1,'rcore.c']]],
+  ['input_5fkey_5fdown_6',['INPUT_KEY_DOWN',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cae8bc0d02cc02c4659145a56243e9bca9',1,'rcore.c']]],
+  ['input_5fkey_5fpressed_7',['INPUT_KEY_PRESSED',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca88f0a7ed0e19b00487c81b0ff5cf82de',1,'rcore.c']]],
+  ['input_5fkey_5freleased_8',['INPUT_KEY_RELEASED',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca0a4e8e35635448ed82d0f997391a9bb6',1,'rcore.c']]],
+  ['input_5fkey_5fup_9',['INPUT_KEY_UP',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca1ff0e5a23a6c176cd728001c86047b5e',1,'rcore.c']]],
+  ['input_5fmouse_5fbutton_5fdown_10',['INPUT_MOUSE_BUTTON_DOWN',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca2985c3ff62144825bee2f4e25271d784',1,'rcore.c']]],
+  ['input_5fmouse_5fbutton_5fup_11',['INPUT_MOUSE_BUTTON_UP',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca644d0a84999b9aa79873a7cdb7a93058',1,'rcore.c']]],
+  ['input_5fmouse_5fposition_12',['INPUT_MOUSE_POSITION',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cac0249204246183d78c59f480948b956b',1,'rcore.c']]],
+  ['input_5fmouse_5fwheel_5fmotion_13',['INPUT_MOUSE_WHEEL_MOTION',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca386985c5ddf21795c9bc3323892820d1',1,'rcore.c']]],
+  ['input_5ftouch_5fdown_14',['INPUT_TOUCH_DOWN',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cab5d4ddb11a1cea3a55fe7d0d0e376a7c',1,'rcore.c']]],
+  ['input_5ftouch_5fposition_15',['INPUT_TOUCH_POSITION',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12cac39739627c12995b8ed1d84d038b1c45',1,'rcore.c']]],
+  ['input_5ftouch_5fup_16',['INPUT_TOUCH_UP',['../rcore_8c.html#a3865ed68b441a5e4123bff616e0cd12ca2ae803b792d2207cbae4b482afcde17e',1,'rcore.c']]]
 ];
